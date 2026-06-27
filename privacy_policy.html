@@ -3,51 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>개인정보처리방침 - GYS Custom Youtube Player</title>
+  <title>개인정보처리방침 - GYS Player</title>
   <style>
-    body { font-family: 'Noto Sans KR', Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.8; color: #333; }
-    h1 { font-size: 24px; border-bottom: 2px solid #4285f4; padding-bottom: 10px; }
-    h2 { font-size: 18px; margin-top: 30px; color: #4285f4; }
-    p { margin: 10px 0; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Noto Sans KR', Arial, sans-serif; background: #f8f9fa; color: #333; }
+    header { background: #4285f4; color: white; padding: 40px 20px; text-align: center; }
+    header h1 { font-size: 28px; }
+    .container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+    .card { background: white; border-radius: 12px; padding: 30px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    h2 { font-size: 18px; color: #4285f4; margin-bottom: 12px; }
+    p { line-height: 1.8; color: #555; margin-bottom: 10px; }
     ul { padding-left: 20px; }
-    li { margin: 5px 0; }
-    .date { color: #888; font-size: 14px; }
+    li { line-height: 2; color: #555; }
+    .date { color: #999; font-size: 14px; margin-bottom: 20px; }
+    footer { text-align: center; padding: 30px; color: #999; font-size: 14px; }
+    footer a { color: #4285f4; text-decoration: none; margin: 0 10px; }
   </style>
 </head>
 <body>
 
-  <h1>개인정보처리방침</h1>
-  <p class="date">최종 업데이트: 2025년 6월</p>
+  <header>
+    <h1>개인정보처리방침</h1>
+  </header>
 
-  <p>GYS Custom Youtube Player(이하 "확장 프로그램")는 사용자의 개인정보를 소중히 여기며, 본 개인정보처리방침을 통해 수집되는 정보와 그 사용 방법을 안내합니다.</p>
+  <div class="container">
+    <p class="date">최종 업데이트: 2025년 6월</p>
 
-  <h2>1. 수집하는 정보</h2>
-  <p>본 확장 프로그램은 Google OAuth를 통해 다음 정보에 접근합니다:</p>
-  <ul>
-    <li>Google 계정 기본 정보 (이메일 주소, 프로필 이름)</li>
-    <li>YouTube 서비스 이용을 위한 인증 토큰</li>
-  </ul>
+    <div class="card">
+      <p>GYS Player(이하 "확장 프로그램")는 사용자의 개인정보를 소중히 여기며, 본 개인정보처리방침을 통해 수집되는 정보와 그 사용 방법을 안내합니다.</p>
+    </div>
 
-  <h2>2. 정보의 이용 목적</h2>
-  <p>수집된 정보는 다음 목적으로만 사용됩니다:</p>
-  <ul>
-    <li>사용자 인증 및 로그인</li>
-    <li>GYS 커스텀 유튜브 플레이어 기능 제공 (재생목록 자동 넘김, 영상 종료 감지 등)</li>
-    <li>서버로부터 플레이어 설정값 수신 및 적용</li>
-  </ul>
+    <div class="card">
+      <h2>1. 수집하는 정보</h2>
+      <p>본 확장 프로그램은 Google OAuth를 통해 다음 정보에 접근합니다:</p>
+      <ul>
+        <li>Google 계정 기본 정보 (이메일 주소, 프로필 이름)</li>
+        <li>YouTube 서비스 이용을 위한 인증 토큰</li>
+      </ul>
+    </div>
 
-  <h2>3. 정보의 제3자 제공</h2>
-  <p>수집된 개인정보는 법령에 따른 경우를 제외하고 제3자에게 제공되지 않습니다.</p>
+    <div class="card">
+      <h2>2. 정보의 이용 목적</h2>
+      <p>수집된 정보는 다음 목적으로만 사용됩니다:</p>
+      <ul>
+        <li>사용자 인증 및 로그인</li>
+        <li>GYS Player 기능 제공 (재생목록 자동 넘김, 영상 종료 감지 등)</li>
+        <li>서버로부터 플레이어 설정값 수신 및 적용</li>
+      </ul>
+    </div>
 
-  <h2>4. 정보의 보관 및 삭제</h2>
-  <p>인증 토큰은 확장 프로그램 사용 중에만 유지되며, 사용자가 로그아웃하거나 확장 프로그램을 제거하면 즉시 삭제됩니다.</p>
+    <div class="card">
+      <h2>3. 정보의 제3자 제공</h2>
+      <p>수집된 개인정보는 법령에 따른 경우를 제외하고 제3자에게 제공되지 않습니다.</p>
+    </div>
 
-  <h2>5. 사용자의 권리</h2>
-  <p>사용자는 언제든지 Google 계정 설정에서 본 확장 프로그램의 접근 권한을 취소할 수 있습니다.</p>
+    <div class="card">
+      <h2>4. 정보의 보관 및 삭제</h2>
+      <p>인증 토큰은 확장 프로그램 사용 중에만 유지되며, 사용자가 로그아웃하거나 확장 프로그램을 제거하면 즉시 삭제됩니다.</p>
+    </div>
 
-  <h2>6. 문의</h2>
-  <p>개인정보처리방침에 관한 문의는 아래 이메일로 연락하시기 바랍니다.</p>
-  <p>이메일: rhdidtjr4279@gmail.com</p>
+    <div class="card">
+      <h2>5. 사용자의 권리</h2>
+      <p>사용자는 언제든지 Google 계정 설정에서 본 확장 프로그램의 접근 권한을 취소할 수 있습니다.</p>
+    </div>
+
+    <div class="card">
+      <h2>6. 문의</h2>
+      <p>개인정보처리방침에 관한 문의는 아래 이메일로 연락하시기 바랍니다.</p>
+      <p>이메일: rhdidtjr4279@gmail.com</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <a href="index.html">홈</a>
+    <a href="terms_of_service.html">서비스 약관</a>
+    <p style="margin-top:10px;">© 2025 GYS Player. All rights reserved.</p>
+  </footer>
 
 </body>
 </html>
